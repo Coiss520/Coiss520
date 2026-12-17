@@ -1,4 +1,4 @@
-<!-- GitHub profile README for https://github.com/Coiss520. 
+<!-- GitHub profile README for https://github.com/Coiss520. 发布方式：新建 public 仓库 Coiss520/Coiss520，把本文件内容提交为 README.md。注意：README.md 必须被替换，上传成 github-profile-README.md 不会显示在 Profile 上。 如果愿意公开真实姓名，可把第一行改成 "Hi, I'm <你的名字>"；不写也不影响。 -->
 Hi, I'm Coiss520
 Second-year master's student in Computer Technology (计算机技术) at Chongqing University of Posts and Telecommunications (CQUPT).
 Targeting 2027 summer internship and fall recruitment roles in LLM inference, LLM algorithms, and agents.
